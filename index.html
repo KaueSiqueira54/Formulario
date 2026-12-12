@@ -3,8 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Formulário</title>
-
+    <title>Oswaldo Vendas | Dados de Nota Fiscal</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -14,110 +13,107 @@
       <fieldset>
         <legend>Dados de Nota Fiscal</legend>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="cnpj">CNPJ/CPF</label>
-            <input id="cnpj" name="cnpj" placeholder="CPF ou CNPJ" required />
-          </div>
+        <div class="data">
+          <label for="cnpj">CNPJ/CPF</label>
+          <input
+            id="cnpj"
+            name="cnpj"
+            type="text"
+            inputmode="numeric"
+            placeholder="CPF ou CNPJ"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="inscricaoEstadual">Inscrição Estadual</label>
-            <input
-              type="text"
-              name="inscricaoEstadual"
-              id="inscricaoEstadual"
-              placeholder="Isento ou digite o número"
-              required
-            />
-          </div>
+        <div class="data">
+          <label for="inscricaoEstadual">Inscrição Estadual</label>
+          <input
+            id="inscricaoEstadual"
+            name="inscricaoEstadual"
+            type="text"
+            placeholder="Isento ou digite o número"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="nomeEmpresa">Nome da empresa</label>
-            <input
-              type="text"
-              id="nomeEmpresa"
-              name="nomeEmpresa"
-              placeholder="Nome da empresa"
-              required
-            />
-          </div>
+        <div class="data full">
+          <label for="nomeEmpresa">Nome da empresa</label>
+          <input
+            id="nomeEmpresa"
+            name="nomeEmpresa"
+            type="text"
+            autocomplete="organization"
+            placeholder="Nome da empresa"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="endereco">Endereço completo:</label>
-            <input
-              type="text"
-              id="endereco"
-              name="endereco"
-              placeholder="Endereço"
-              required
-            />
-          </div>
+        <div class="data full">
+          <label for="endereco">Endereço completo</label>
+          <input
+            id="endereco"
+            name="endereco"
+            type="text"
+            autocomplete="street-address"
+            placeholder="Rua, número, bairro, cidade"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="cep">CEP:</label>
-            <input
-              id="cep"
-              type="text"
-              name="cep"
-              placeholder="CEP:"
-              required
-            />
-          </div>
+        <div class="data">
+          <label for="cep">CEP</label>
+          <input
+            id="cep"
+            name="cep"
+            type="text"
+            inputmode="numeric"
+            autocomplete="postal-code"
+            maxlength="9"
+            placeholder="00000-000"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="email">Email:</label>
-            <input
-              id="email"
-              type="email"
-              name="email"
-              placeholder="Email:"
-              required
-            />
-          </div>
+        <div class="data">
+          <label for="telefone">Telefone</label>
+          <input
+            id="telefone"
+            name="telefone"
+            type="tel"
+            autocomplete="tel"
+            placeholder="(11) 90000-0000"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="observacao">Observação:</label>
-            <input
-              id="observacao"
-              name="observacao"
-              type="text"
-              placeholder="Observações:"
-            />
-          </div>
+        <div class="data">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="email@exemplo.com"
+            required
+          />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="telefone">Telefone:</label>
-            <input
-              id="telefone"
-              name="telefone"
-              type="number"
-              placeholder="Telefone:"
-              required
-            />
-          </div>
+        <div class="data">
+          <label for="data">Data da nota</label>
+          <input id="data" name="data" type="date" required />
         </div>
 
-        <div class="container_data">
-          <div class="data">
-            <label for="data">Data da nota:</label>
-            <input id="data" name="data" type="date" required />
-          </div>
+        <div class="data full">
+          <label for="observacao">Observação</label>
+          <textarea
+            id="observacao"
+            name="observacao"
+            rows="3"
+            placeholder="Observações (opcional)"
+          ></textarea>
         </div>
-        <div class="button">
+
+        <div class="button full">
           <button type="submit">Enviar</button>
         </div>
       </fieldset>
