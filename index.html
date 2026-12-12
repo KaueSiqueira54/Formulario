@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Oswaldo Vendas</h1>
+
+    <form id="form-nota">
+      <fieldset>
+        <legend>Dados de Nota Fiscal</legend>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="cnpj">CNPJ/CPF</label>
+            <input id="cnpj" name="cnpj" placeholder="CPF ou CNPJ" required />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="inscricaoEstadual">Inscrição Estadual</label>
+            <input
+              type="text"
+              name="inscricaoEstadual"
+              id="inscricaoEstadual"
+              placeholder="Isento ou digite o número"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="nomeEmpresa">Nome da empresa</label>
+            <input
+              type="text"
+              id="nomeEmpresa"
+              name="nomeEmpresa"
+              placeholder="Nome da empresa"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="endereco">Endereço completo:</label>
+            <input
+              type="text"
+              id="endereco"
+              name="endereco"
+              placeholder="Endereço"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="cep">CEP:</label>
+            <input
+              id="cep"
+              type="text"
+              name="cep"
+              placeholder="CEP:"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="email">Email:</label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              placeholder="Email:"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="observacao">Observação:</label>
+            <input
+              id="observacao"
+              name="observacao"
+              type="text"
+              placeholder="Observações:"
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="telefone">Telefone:</label>
+            <input
+              id="telefone"
+              name="telefone"
+              type="number"
+              placeholder="Telefone:"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="container_data">
+          <div class="data">
+            <label for="data">Data da nota:</label>
+            <input id="data" name="data" type="date" required />
+          </div>
+        </div>
+        <div class="button">
+          <button type="submit">Enviar</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <script src="index.js"></script>
+  </body>
+</html>
